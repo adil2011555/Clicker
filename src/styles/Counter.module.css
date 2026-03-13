@@ -1,0 +1,54 @@
+.div{
+    height: 300px;
+    width: 750px;
+    border-radius: 15px;
+    background-color: brown;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 4px 1.2px aquamarine;
+    font-size: 30px;
+    font-weight: 700;
+}
+.box{
+    display: flex;
+    gap: 25px;
+}
+.box button {
+    height: 40px;
+    width: 200px;
+    border-radius: 13px;
+    border: none;
+    box-shadow: 0 0 4px 1.2px gray;
+    background-color: #ba8211;
+}
+.box button:hover{
+    background-color: aquamarine;
+}
+@media (max-width: 600px) {
+
+  .div {
+    width: 90%;
+    margin-top: 50px;
+    padding: 15px;
+  }
+
+  .div h1 {
+    font-size: 40px;
+  }
+
+  .box {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .box button {
+    width: 100%;
+    font-size: 18px;
+    padding: 12px;
+  }
+
+}
